@@ -1,0 +1,9 @@
+{
+  "name": "AirportMicFix",
+  "version_number": "1.1.0",
+  "website_url": "",
+  "description": "Real-time RNNoise AI Noise Suppression, 85Hz High-Pass Filter, Neural Speech Gate, Noise Gate & Anti-Earrape Soft Limiter for Content Warning. Kills airport/fan noise EVEN WHILE TALKING!",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
